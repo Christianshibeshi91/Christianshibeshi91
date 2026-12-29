@@ -15,5 +15,5 @@ Certified: Microsoft Power Platform Developer (PL-400), Power Platform Functiona
 ```text
 Focus      Power Platform · Copilot Studio · SharePoint · Power BI · GRC
 Pattern    approval workflows, RPA, ALM, tenant governance, exec analytics
-Not        transport, logistics, limousine operations
+Uber       full-time Seattle driver ~8 yrs, ended 2023 — real and on the record
 ```
