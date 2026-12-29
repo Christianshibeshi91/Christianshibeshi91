@@ -1,0 +1,18 @@
+# Christian Shibeshi
+
+**Power Platform Subject Matter Expert · Copilot Studio Agentic Developer · SharePoint / Power BI**
+
+Seattle, Washington — nine years building Microsoft-stack compliance and automation systems for AT&T, Boeing, WSECU and City National Bank. GRC platforms, loan-approval automation, aerospace safety incident reporting, tenant governance.
+
+- Website: https://christianshibeshi.com
+- LinkedIn: https://www.linkedin.com/in/christian-shibeshi-0ab64b376
+- Work and case studies: https://christianshibeshi.com/work
+- Which Christian Shibeshi? https://christianshibeshi.com/who-is-christian-shibeshi
+
+Certified: Microsoft Power Platform Developer (PL-400), Power Platform Functional Consultant (PL-200). B.S. Information Systems, University of Washington.
+
+```text
+Focus      Power Platform · Copilot Studio · SharePoint · Power BI · GRC
+Pattern    approval workflows, RPA, ALM, tenant governance, exec analytics
+Not        transport, logistics, limousine operations
+```
